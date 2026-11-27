@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f7f8;
+}
+/* Header */
+header {
+    background-color: teal;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+/* Navigation */
+nav {
+    background-color: darkslategray;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+/* Sections */
+section {
+    padding: 20px;
+    margin: 15px;
+    background-color: white;
+}
+h2 {
+    color: teal;
+}
+/* Appointment Form */
+form {
+    width: 80%;
+    max-width: 400px;
+    margin: auto;
+}
+label {
+    display: block;
+    margin-top: 12px;
+}
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+button {
+    background-color: teal;
+    color: white;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: darkslategray;
+}
+input:focus, select:focus, button:focus-visible, nav a:focus-visible {
+    outline: 2px solid orange;
+}
+/* Footer */
+footer {
+    background-color: darkslategray;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
